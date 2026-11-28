@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.4.4
+
+- **Shared agent setup (Codex + Claude Code)**: agent notes moved from `CLAUDE.md` to `AGENTS.md` (single source); `CLAUDE.md` now only imports it (`@AGENTS.md`). Repo skills live in `.agents/skills/` (`preflight`, `css-conventions`, `wrangler`, `workers-best-practices`, `frameworks-on-cloudflare`, `web-perf`); `.claude/skills` is a symlink to it. `.gitignore` now ignores only `.claude/settings.local.json`.
+- Closed the obsolete Dependabot rollup PR (rollup is no longer in the tree since Astro 7.4).
+
 ## 4.4.3
 
 - **Security**: cleared all 15 open Dependabot alerts (8 high, 5 medium, 2 low): `astro` 7.3.8 → 7.4.13 (2 direct alerts), `undici` 8.11.2 → 8.14.0 (via astro → unifont) and 7.29.1 → 7.30.2 (via `wrangler` 4.149.0 → 4.169.0 → miniflare), `fast-uri` 3.1.8 → 3.1.9 (via `@astrojs/check`). Also `@astrojs/mdx` 8.0.3 → 8.1.6, `@astrojs/check` 0.9.10 → 0.9.12. `pnpm audit` clean.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.4.3
+
+- **Security**: cleared all 15 open Dependabot alerts (8 high, 5 medium, 2 low): `astro` 7.3.8 → 7.4.13 (2 direct alerts), `undici` 8.11.2 → 8.14.0 (via astro → unifont) and 7.29.1 → 7.30.2 (via `wrangler` 4.149.0 → 4.169.0 → miniflare), `fast-uri` 3.1.8 → 3.1.9 (via `@astrojs/check`). Also `@astrojs/mdx` 8.0.3 → 8.1.6, `@astrojs/check` 0.9.10 → 0.9.12. `pnpm audit` clean.
+
 ## 4.4.2
 
 - **License unified to CC BY-NC-SA 4.0 everywhere**: footer label (was "CC BY-SA 4.0"), `site.json` `license_url` (pointed at BY-NC-ND 3.0) and README wording now all agree.

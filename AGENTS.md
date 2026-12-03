@@ -31,8 +31,10 @@
 
 ## Release flow
 
-Use the `preflight` skill (changelog first → version bump → build → stop
-for review). Commit format: `X.Y.Z | short description`. Deploy command below.
+**Always** use the `preflight` skill for every commit, including when asked to
+just "commit" (changelog first → version bump → build → stop for review).
+No plain commits that skip it. Commit format: `X.Y.Z | short description`.
+Deploy command below.
 
 ## 🛑 Book covers are ADD-ONLY — never delete them
 

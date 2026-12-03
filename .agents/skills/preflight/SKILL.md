@@ -7,6 +7,18 @@ description: Pre-deploy checklist — format, lint, changelog, version bump, bui
 
 Pre-deploy checklist. Run this before every production push.
 
+## 🛑 Always run preflight — no plain commits
+
+Every commit to this repo goes through preflight, even when the user only
+says "commit this", and even for chores, cleanups or docs-only changes.
+Never make a plain `chore:`/`fix:` commit that skips it. That leaves
+`CHANGELOG.md` and `package.json` out of step with the code.
+
+- "Commit" means: run these steps, stop at step 8 for approval, then commit
+  as `X.Y.Z | short description`.
+- If an earlier non-preflight commit already exists, run preflight on top of
+  it and give it its own changelog entry.
+
 ## Steps
 
 1. **Format** — run the project's format command (e.g. `pnpm format`)

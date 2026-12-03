@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.4.5
+
+- **SVG archive**: 310 SVGs that nothing imports moved from `src/assets/svgs/` into `src/assets/svgs/_archive/` (`icons/`, `noun-project/`, `junglestar/`, `illustrations/`, `brands/`, with a README), kept for later rather than deleted. The 24 live icons keep their paths, so no imports changed. Same-name variants and the old "copy" files now end in `-alt`. Nothing in `_archive/` ships.
+- **Dead code removed**: components nothing imports (`AnimHeader2Black`, `WaveSection` + its README, `background_frama`), CSS files not imported anywhere (`awesome_colours`, `landing`, `typography`, `palette`, `fluid_typography/*`), unused images in `src/assets/p/`, 9 unused project logos in `src/assets/ico/`, the old `public/assets/og_*.png` (replaced by the generated `/og/*.png`; `og_logo.png` kept), `public/assets/junglestar_logo.png`, and a stray macOS `Icon\r` file.
+- **Showcase fix**: the "webapps" card pointed at a missing `emty.svg`; now an explicit no-icon entry with alt name `webapps` (was a copied `shopify`). It looks the same as before.
+- **Config tidy**: dropped unused tsconfig aliases (`@root`, `@footer`, `@fav`, `@pdf`, `@intro`), the `_lab` `fs.deny` rule, the `check`/`buildv`/`builddev`/`upg` scripts and the direct `canvaskit-wasm` devDependency (`astro-og-canvas` still brings it in). `.gitignore` now ignores `.vscode/*` but keeps sharing `extensions.json` and `launch.json`.
+- **Agent rule**: the `preflight` skill and `AGENTS.md` now say every commit goes through preflight, even a plain "commit this".
+
 ## 4.4.4
 
 - **Shared agent setup (Codex + Claude Code)**: agent notes moved from `CLAUDE.md` to `AGENTS.md` (single source); `CLAUDE.md` now only imports it (`@AGENTS.md`). Repo skills live in `.agents/skills/` (`preflight`, `css-conventions`, `wrangler`, `workers-best-practices`, `frameworks-on-cloudflare`, `web-perf`); `.claude/skills` is a symlink to it. `.gitignore` now ignores only `.claude/settings.local.json`.

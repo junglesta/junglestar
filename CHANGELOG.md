@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.4.10
+
+- **Dev tooling**: added `.claude/launch.json` (`junglestar-dev`: `pnpm astro dev` on port 4321), so the Claude desktop app's browser pane can start a local preview in any checkout or worktree. Not part of the site build; no deploy needed.
+
 ## 4.4.9
 
 - **Showcase typo**: Jungle Speak subtitle "Serarch" → "Search".

@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.4.6
+
+- **Menu order**: Showcase moved to the end, after About, in both the nav (`Nav.astro`) and `menu.json`.
+
 ## 4.4.5
 
 - **SVG archive**: 310 SVGs that nothing imports moved from `src/assets/svgs/` into `src/assets/svgs/_archive/` (`icons/`, `noun-project/`, `junglestar/`, `illustrations/`, `brands/`, with a README), kept for later rather than deleted. The 24 live icons keep their paths, so no imports changed. Same-name variants and the old "copy" files now end in `-alt`. Nothing in `_archive/` ships.

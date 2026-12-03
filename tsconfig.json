@@ -10,7 +10,6 @@
     ],
     "baseUrl": ".",
     "paths": {
-      "@root/*": ["src/*"],
       //one level deep
       "@components/*": ["src/components/*"],
       "@layouts/*": ["src/layouts/*"],
@@ -18,14 +17,9 @@
       "@styles/*": ["src/styles/*"],
       "@assets/*": ["src/assets/*"],
       "@data/*": ["src/data/*"],
-      //two levels deep
-      "@footer/*": ["src/components/footer/*"],
       //ASSETS STUFF
-      "@fav/*": ["src/assets/favicons/*"],
       "@p/*": ["src/assets/p/*"],
-      "@pdf/*": ["src/assets/pdf/*"],
-      "@svgs/*": ["src/assets/svgs/*"],
-      "@intro/*": ["src/assets/intro/*"]
+      "@svgs/*": ["src/assets/svgs/*"]
     }
   }
 }

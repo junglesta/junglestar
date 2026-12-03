@@ -135,10 +135,5 @@ export default defineConfig({
 				'@utils': '/src/utils',
 			},
 		},
-		server: {
-			fs: {
-				deny: ['**/src/_lab/**', '**/_lab/**'],
-			},
-		},
 	},
 });

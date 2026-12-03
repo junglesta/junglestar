@@ -11,15 +11,11 @@
     "prebuild": "node scripts/cache-covers.mjs",
     "dev": "rm -rf .astro && astro dev --open",
     "dev:clean": "pnpm clean && astro dev --open",
-    "check": "astro check --watch & astro dev",
     "build": "find public -name '.DS_Store' -delete && astro build --force",
-    "buildv": "astro build --verbose",
-    "builddev": "astro build --devOutput",
     "buildwithtest": "astro check && tsc --noEmit && astro build",
     "preview": "astro preview",
     "deploy:cf": "pnpm build && wrangler deploy",
-    "astro": "astro",
-    "upg": "npx @astrojs/upgrade"
+    "astro": "astro"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
@@ -28,7 +24,6 @@
     "@biomejs/biome": "^2.5.15",
     "astro": "^7.4.13",
     "astro-og-canvas": "^0.13.2",
-    "canvaskit-wasm": "^0.42.0",
     "prettier": "3.9.10",
     "prettier-plugin-astro": "1.1.1",
     "sharp": "^0.35.5",

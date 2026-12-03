@@ -22,7 +22,11 @@ pnpm-debug.log*
 
 # macOS-specific files
 .DS_Store
-.vscode
+
+# editor: share only the recommended extensions + launch config
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
 
 # Claude Code local settings (skills are shared: .claude/skills -> .agents/skills)
 .claude/settings.local.json

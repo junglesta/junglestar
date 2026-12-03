@@ -110,8 +110,8 @@
     "tags": ["service", "bulding"],
     "url": "#",
     "icon": {
-      "url": "emty.svg",
-      "name": "shopify"
+      "url": "",
+      "name": "webapps"
     },
     "permalink": "/works/shopify/",
     "description": null

@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.4.9
+
+- **Showcase typo**: Jungle Speak subtitle "Serarch" → "Search".
+
 ## 4.4.8
 
 - **Showcase: FIKO added** (Dec 2025): [fiko.junglestar.org](https://fiko.junglestar.org), the layered CSS foundation (cascade layers, OKLCH colours, design tokens). New icon `src/assets/ico/fiko/fiko.svg`: fiko's "F", turned 90° counter-clockwise, in its rounded tile, black outlines only with no fill, to match the other line-style icons. Drawn as shapes instead of font text so it looks the same on every device.

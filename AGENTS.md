@@ -5,11 +5,16 @@
 - **Instructions**: this file (`AGENTS.md`) is the single source. Codex and most
   agents read it directly; `CLAUDE.md` only contains `@AGENTS.md` so Claude Code
   imports it. Edit here, never in `CLAUDE.md`.
-- **Skills**: `.agents/skills/<name>/SKILL.md` (Agent Skills format). Codex reads
-  `.agents/skills` natively; `.claude/skills` is a symlink to it for Claude Code.
-  Add or edit skills only in `.agents/skills/`.
-- Repo skills: `preflight` (release flow), `css-conventions`, plus Cloudflare's
-  `wrangler`, `workers-best-practices`, `frameworks-on-cloudflare`, `web-perf`.
+- **Skills: one copy each, no duplicates.**
+  - Generic skills (`preflight`, `css-conventions`, `wrangler`,
+    `workers-best-practices`, `frameworks-on-cloudflare`, `web-perf`, ...) live
+    only in the global skills repo `~/.claude/skills/` (`junglesta/C_skills`).
+    Claude Code reads it directly; `~/.codex/skills/` symlinks to it for Codex.
+    Edit them there, never copy them into this repo.
+  - `.agents/skills/` holds junglestar-only skills (none yet). Codex reads it
+    natively; `.claude/skills` is a symlink to it for Claude Code. Give them
+    names no global skill uses (e.g. `preflight-junglestar`): on a name clash
+    Claude Code loads the global skill and ignores the repo one.
 
 ## Stack & conventions
 

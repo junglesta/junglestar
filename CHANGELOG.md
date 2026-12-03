@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.4.7
+
+- **Skills: one copy each**: removed the 6 skill copies from `.agents/skills/` (`preflight`, `css-conventions`, `wrangler`, `workers-best-practices`, `frameworks-on-cloudflare`, `web-perf`). They live only in the global skills repo (`~/.claude/skills`, `junglesta/C_skills`). The repo copy of `preflight` had already drifted from it, and Claude Code was loading the global one anyway. `.agents/skills/` now holds only junglestar-specific skills (none yet; see its README). `AGENTS.md` updated to match.
+
 ## 4.4.6
 
 - **Menu order**: Showcase moved to the end, after About, in both the nav (`Nav.astro`) and `menu.json`.

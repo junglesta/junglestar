@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="fiko">
+  <!-- fiko mark: outline-only "F" (turned 90° counter-clockwise) in its tile, black strokes, no fill,
+       to match the line-style showcase icons. Drawn as shapes (no font). -->
+  <g fill="none" stroke="#000" stroke-width="0.6" stroke-linejoin="round" transform="rotate(270 16 16)">
+    <rect x="1.5" y="1.5" width="29" height="29" rx="3"/>
+    <path d="M9 7h14v4.2h-9.2v3.6h7.8v4.1h-7.8V25H9z"/>
+  </g>
+</svg>

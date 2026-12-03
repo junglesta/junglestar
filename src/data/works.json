@@ -43,7 +43,7 @@
   },
   {
     "id": "speak",
-    "date": "2026-05-01",
+    "date": "2026-12-01",
     "title": "JUNGLE SPEAK",
     "subtitle": "Quotes collection. Serarch. Quote Source.",
     "category": "website",
@@ -54,6 +54,18 @@
       "name": "speak"
     },
     "permalink": "/works/speak/",
+    "description": ""
+  },
+  {
+    "id": "fiko",
+    "date": "2025-12-01",
+    "title": "FIKO",
+    "subtitle": "LOOK GOOD OR DIE! CSS foundation: cascade layers, OKLCH colours, design tokens. Zero specificity wars.",
+    "category": "framework",
+    "tags": ["CSS", "framework", "open-source"],
+    "url": "https://fiko.junglestar.org/?ref=junglestar",
+    "icon": { "url": "fiko/fiko.svg", "name": "fiko" },
+    "permalink": "/works/fiko/",
     "description": ""
   },
   {

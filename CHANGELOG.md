@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.4.8
+
+- **Showcase: FIKO added** (Dec 2025): [fiko.junglestar.org](https://fiko.junglestar.org), the layered CSS foundation (cascade layers, OKLCH colours, design tokens). New icon `src/assets/ico/fiko/fiko.svg`: fiko's "F", turned 90° counter-clockwise, in its rounded tile, black outlines only with no fill, to match the other line-style icons. Drawn as shapes instead of font text so it looks the same on every device.
+- **Showcase: Jungle Speak re-dated** May 2026 → Dec 2026 after its latest update, so it now leads the list.
+
 ## 4.4.7
 
 - **Skills: one copy each**: removed the 6 skill copies from `.agents/skills/` (`preflight`, `css-conventions`, `wrangler`, `workers-best-practices`, `frameworks-on-cloudflare`, `web-perf`). They live only in the global skills repo (`~/.claude/skills`, `junglesta/C_skills`). The repo copy of `preflight` had already drifted from it, and Claude Code was loading the global one anyway. `.agents/skills/` now holds only junglestar-specific skills (none yet; see its README). `AGENTS.md` updated to match.
